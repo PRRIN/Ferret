@@ -37,18 +37,7 @@ RUN sudo apt-get install -y dotnet-sdk-5.0
 
 RUN rm packages-microsoft-prod.deb
 
-# https://stackoverflow.com/questions/600079/how-do-i-clone-a-subdirectory-only-of-a-git-repository/52269934#52269934
-
-RUN git clone --depth 1 --filter=blob:none --sparse https://github.com/dns-groot/Ferret.git 
-RUN cd Ferret && \
-    git sparse-checkout init --cone && \
-    git sparse-checkout set TestGenerator
-
-WORKDIR $HOME/Ferret/TestGenerator/
-
-# RUN cd TestGenerator/Tests && sudo dotnet add package coverlet.msbuild
-
-RUN dotnet build --configuration Release 
+WORKDIR $HOME/ 
 
 # RUN sudo chown -R ferret:ferret /tmp/NuGetScratch/
 # Run eternal loop

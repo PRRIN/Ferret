@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "foo.fnni.",
+      "Type": "NS"
+    },
+    "ZenResponseTag": "E2"
+  }
+]

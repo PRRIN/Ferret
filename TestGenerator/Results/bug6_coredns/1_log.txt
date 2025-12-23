@@ -1,0 +1,8 @@
+2025-12-22 13:02:40.815855	Checking zone: 0
+2025-12-22 13:02:41.568565	Checking zone: 1
+2025-12-22 13:02:42.292669	Checking zone: 2
+2025-12-22 13:02:43.039362	Checking zone: 3
+2025-12-22 13:02:43.806288	Checking zone: 4
+2025-12-22 13:02:44.553303	Total time for checking from 0-5: 5.95644474029541s
+Errors:
+{}

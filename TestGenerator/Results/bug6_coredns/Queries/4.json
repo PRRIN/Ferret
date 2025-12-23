@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "com.",
+      "Type": "SOA"
+    },
+    "ZenResponseTag": "E1"
+  }
+]

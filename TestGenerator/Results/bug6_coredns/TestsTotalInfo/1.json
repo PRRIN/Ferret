@@ -1,0 +1,33 @@
+{
+  "Zone": [
+    "fnni.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "foo.fnni.\tCNAME\tcom.\n",
+    "fnni.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "foo.fnni.",
+    "Type": "NS"
+  },
+  "Response": {
+    "Tag": "E2",
+    "Records": [
+      {
+        "Type": "CNAME",
+        "Name": "foo.fnni.",
+        "Rdata": "com."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": true,
+      "Name": "com.",
+      "Type": "NS"
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "CNAME",
+      "Name": "foo.fnni.",
+      "Rdata": "com."
+    }
+  ]
+}

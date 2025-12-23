@@ -13,11 +13,13 @@ RUN apt-get install -y \
 
 RUN  curl https://sh.rustup.rs -sSf | sh -s -- -y
 
-RUN git clone https://github.com/bluejekyll/trust-dns.git
+RUN git clone https://github.com/hickory-dns/hickory-dns.git
+RUN mv hickory-dns trust-dns
 
 ARG latest=false
 
 RUN if [ "$latest" = "false" ] ; then cd trust-dns && git reset --hard 7d9b186121fb5cb331cf2ec6baa47846b83de8fc ; fi
+COPY Trustdns/named.rs /trust-dns/bin/src/
 
 RUN cd trust-dns && \
     /root/.cargo/bin/cargo build --release -p trust-dns

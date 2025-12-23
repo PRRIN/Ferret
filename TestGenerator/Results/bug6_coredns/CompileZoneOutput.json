@@ -1,0 +1,7 @@
+{
+  "3": "Results/ValidZoneFileTests/ZoneFiles/3.txt:2: using RFC1035 TTL semantics\nzone uni/IN: loaded serial 3\ndump zone to Results/ValidZoneFileTests/ZoneFiles/3.txt...done\nOK\n",
+  "0": "Results/ValidZoneFileTests/ZoneFiles/0.txt:2: using RFC1035 TTL semantics\nzone www/IN: loaded serial 3\ndump zone to Results/ValidZoneFileTests/ZoneFiles/0.txt...done\nOK\n",
+  "2": "Results/ValidZoneFileTests/ZoneFiles/2.txt:2: using RFC1035 TTL semantics\nzone bankcard/IN: loaded serial 3\ndump zone to Results/ValidZoneFileTests/ZoneFiles/2.txt...done\nOK\n",
+  "1": "Results/ValidZoneFileTests/ZoneFiles/1.txt:2: using RFC1035 TTL semantics\nzone fnni/IN: loaded serial 3\ndump zone to Results/ValidZoneFileTests/ZoneFiles/1.txt...done\nOK\n",
+  "4": "Results/ValidZoneFileTests/ZoneFiles/4.txt:2: using RFC1035 TTL semantics\nzone com/IN: loaded serial 3\ndump zone to Results/ValidZoneFileTests/ZoneFiles/4.txt...done\nOK\n"
+}

@@ -25,7 +25,17 @@
 
         private static Zen<bool> RRLookupConstraints(Zen<Zone> z, Zen<Query> q, Zen<IList<ResourceRecord>> rrs)
         {
+            var soa_name = new List<byte> { 97 };
+            var soa_rr = new ResourceRecord { RName = new DomainName { Value = soa_name }, RType = RecordType.SOA, RData = new DomainName { Value = new List<byte>() } };
+            var cname_name = new List<byte> { 97, 98 };
+            var cname_data = new List<byte> { 100 };
+            var cname_rr = new ResourceRecord { RName = new DomainName { Value = cname_name }, RType = RecordType.CNAME, RData = new DomainName { Value = cname_data } };
+
+            var rrlist = new List<ResourceRecord> { soa_rr, cname_rr };
+            var zone = Zone.Create(rrlist);
+
             return And(
+                z == zone,
                 z.IsValidZoneForRRLookup(),
                 q.IsValidQuery(),
                 Utils.IsPrefix(z.GetRecords().Where(r => r.GetRType() == RecordType.SOA).At(0).Value().GetRName(), q.GetQName()),

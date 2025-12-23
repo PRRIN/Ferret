@@ -1,7 +1,5 @@
 FROM golang:1.14
 
-RUN apt-get update 
-
 RUN git clone https://github.com/coredns/coredns
 
 ARG latest=false
