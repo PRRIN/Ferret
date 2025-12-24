@@ -1,0 +1,39 @@
+{
+  "Zone": [
+    "foo.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "campus.foo.\tDNAME\tfoo.\n",
+    "mybankcard.foo.\tNS\tmybankcard.net.\n",
+    "foo.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "uni.campus.foo.",
+    "Type": "TXT"
+  },
+  "Response": {
+    "Tag": "D1",
+    "Records": [
+      {
+        "Type": "DNAME",
+        "Name": "campus.foo.",
+        "Rdata": "foo."
+      },
+      {
+        "Type": "CNAME",
+        "Name": "uni.campus.foo.",
+        "Rdata": "bar.foo."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": true,
+      "Name": "bar.foo.",
+      "Type": "TXT"
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "DNAME",
+      "Name": "campus.foo.",
+      "Rdata": "foo."
+    }
+  ]
+}

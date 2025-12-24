@@ -1,0 +1,25 @@
+{
+  "Zone": [
+    "email.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "com.email.\tDNAME\temail.\n",
+    "www.email.\tNS\twww.example.\n",
+    "email.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "example.email.",
+    "Type": "DNAME"
+  },
+  "Response": {
+    "Tag": "R2",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "email."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Zone": [
+    "com.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "bank.com.\tDNAME\tcom.\n",
+    "foo.com.\tNS\tfoo.mybankcard.\n",
+    "com.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "com.",
+    "Type": "AAAA"
+  },
+  "Response": {
+    "Tag": "E3",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "com."
+    }
+  ]
+}

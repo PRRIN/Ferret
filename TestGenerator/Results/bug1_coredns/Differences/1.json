@@ -1,0 +1,42 @@
+[
+  {
+    "Query Name": "uni.campus.foo.",
+    "Query Type": "TXT",
+    "Groups": [
+      {
+        "Server/s": "bind powerdns ",
+        "Response": [
+          "id 7697",
+          "opcode QUERY",
+          "rcode NXDOMAIN",
+          "flags QR AA",
+          ";QUESTION",
+          "uni.campus.foo. IN TXT",
+          ";ANSWER",
+          "campus.foo. 500 IN DNAME foo.",
+          "uni.campus.foo. 500 IN CNAME uni.foo.",
+          ";AUTHORITY",
+          "foo. 500 IN SOA ns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "coredns ",
+        "Response": [
+          "id 33608",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "uni.campus.foo. IN TXT",
+          ";ANSWER",
+          "campus.foo. 500 IN DNAME foo.",
+          "uni.campus.foo. 500 IN CNAME uni.foo.",
+          ";AUTHORITY",
+          "foo. 500 IN NS ns1.outside.edu.",
+          ";ADDITIONAL"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "Zone": [
+    "mybankcard.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "example.mybankcard.\tDNAME\tmybankcard.\n",
+    "bar.mybankcard.\tNS\tbar.net.\n",
+    "mybankcard.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "bar.mybankcard.",
+    "Type": "AAAA"
+  },
+  "Response": {
+    "Tag": "E4",
+    "Records": [
+      {
+        "Type": "NS",
+        "Name": "bar.mybankcard.",
+        "Rdata": "bar.net."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "NS",
+      "Name": "bar.mybankcard.",
+      "Rdata": "bar.net."
+    }
+  ]
+}

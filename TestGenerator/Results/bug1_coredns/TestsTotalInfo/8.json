@@ -1,0 +1,26 @@
+{
+  "Zone": [
+    "email.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "uni.email.\tDNAME\temail.\n",
+    "mybankcard.email.\tNS\tmybankcard.bar.\n",
+    "email.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "uni.email.",
+    "Type": "AAAA"
+  },
+  "Response": {
+    "Tag": "E3",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "DNAME",
+      "Name": "uni.email.",
+      "Rdata": "email."
+    }
+  ]
+}

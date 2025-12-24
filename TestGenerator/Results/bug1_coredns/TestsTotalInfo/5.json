@@ -1,0 +1,32 @@
+{
+  "Zone": [
+    "com.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "uni.com.\tDNAME\tcom.\n",
+    "bar.com.\tNS\tbar.bank.\n",
+    "com.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "foo.bar.com.",
+    "Type": "TXT"
+  },
+  "Response": {
+    "Tag": "R1",
+    "Records": [
+      {
+        "Type": "NS",
+        "Name": "bar.com.",
+        "Rdata": "bar.bank."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "NS",
+      "Name": "bar.com.",
+      "Rdata": "bar.bank."
+    }
+  ]
+}

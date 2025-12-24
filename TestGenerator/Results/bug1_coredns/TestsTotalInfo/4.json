@@ -1,0 +1,32 @@
+{
+  "Zone": [
+    "mybankcard.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "email.mybankcard.\tDNAME\tmybankcard.\n",
+    "www.mybankcard.\tNS\twww.fnni.\n",
+    "mybankcard.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "email.mybankcard.",
+    "Type": "DNAME"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "DNAME",
+        "Name": "email.mybankcard.",
+        "Rdata": "mybankcard."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "DNAME",
+      "Name": "email.mybankcard.",
+      "Rdata": "mybankcard."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "email.mybankcard.",
+      "Type": "DNAME"
+    },
+    "ZenResponseTag": "E1"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "uni.email.",
+      "Type": "AAAA"
+    },
+    "ZenResponseTag": "E3"
+  }
+]

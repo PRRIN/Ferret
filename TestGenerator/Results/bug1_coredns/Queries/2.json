@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "www.bar.www.",
+      "Type": "TXT"
+    },
+    "ZenResponseTag": "R2"
+  }
+]

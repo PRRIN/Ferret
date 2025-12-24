@@ -1,0 +1,30 @@
+{
+  "Zone": [
+    "foo.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "fnni.foo.\tDNAME\tfoo.\n",
+    "email.foo.\tNS\temail.bankcard.\n",
+    "foo.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "foo.",
+    "Type": "SOA"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "SOA",
+        "Name": "foo."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "foo."
+    }
+  ]
+}

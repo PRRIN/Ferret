@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "example.email.",
+      "Type": "DNAME"
+    },
+    "ZenResponseTag": "R2"
+  }
+]
