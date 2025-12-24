@@ -1,0 +1,5 @@
+foo.					      500 IN SOA	ns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048
+foo.					      500 IN NS		ns1.outside.edu.
+bar.foo.				      500 IN CNAME	com.foo.
+campus.foo.				      500 IN A		1.1.1.1
+com.foo.				      500 IN CNAME	campus.foo.

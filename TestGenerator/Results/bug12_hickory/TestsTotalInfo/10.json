@@ -1,0 +1,33 @@
+{
+  "Zone": [
+    "com.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "email.com.\tCNAME\tbankcard.com.\n",
+    "bankcard.com.\tCNAME\tfnni.com.\n",
+    "fnni.com.\tA\t1.1.1.1\n",
+    "com.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "bankcard.com.",
+    "Type": "CNAME"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "CNAME",
+        "Name": "bankcard.com.",
+        "Rdata": "fnni.com."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "CNAME",
+      "Name": "bankcard.com.",
+      "Rdata": "fnni.com."
+    }
+  ]
+}

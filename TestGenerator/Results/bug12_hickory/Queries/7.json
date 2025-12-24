@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "example.bank.bankcard.",
+      "Type": "A"
+    },
+    "ZenResponseTag": "R2"
+  }
+]

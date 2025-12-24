@@ -1,0 +1,27 @@
+{
+  "Zone": [
+    "net.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "fnni.net.\tCNAME\texample.net.\n",
+    "example.net.\tCNAME\tcom.net.\n",
+    "com.net.\tA\t1.1.1.1\n",
+    "net.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "mybankcard.bar.fnni.net.",
+    "Type": "DNAME"
+  },
+  "Response": {
+    "Tag": "R2",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "CNAME",
+      "Name": "fnni.net.",
+      "Rdata": "example.net."
+    }
+  ]
+}

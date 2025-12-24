@@ -1,0 +1,26 @@
+{
+  "Zone": [
+    "mybankcard.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "www.mybankcard.\tCNAME\tuni.mybankcard.\n",
+    "uni.mybankcard.\tCNAME\tfnni.mybankcard.\n",
+    "fnni.mybankcard.\tA\t1.1.1.1\n",
+    "mybankcard.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "mybankcard.",
+    "Type": "CNAME"
+  },
+  "Response": {
+    "Tag": "E3",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "mybankcard."
+    }
+  ]
+}

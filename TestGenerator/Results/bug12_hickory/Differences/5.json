@@ -1,0 +1,39 @@
+[
+  {
+    "Query Name": "uni.com.bank.",
+    "Query Type": "SOA",
+    "Groups": [
+      {
+        "Server/s": "bind powerdns coredns ",
+        "Response": [
+          "id 53934",
+          "opcode QUERY",
+          "rcode NXDOMAIN",
+          "flags QR AA",
+          ";QUESTION",
+          "uni.com.bank. IN SOA",
+          ";ANSWER",
+          ";AUTHORITY",
+          "bank. 0 IN SOA ns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "trustdns ",
+        "Response": [
+          "id 45062",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "uni.com.bank. IN SOA",
+          ";ANSWER",
+          "bank. 2419200 IN SOA ns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048",
+          ";AUTHORITY",
+          "bank. 500 IN NS ns1.outside.edu.",
+          ";ADDITIONAL"
+        ]
+      }
+    ]
+  }
+]

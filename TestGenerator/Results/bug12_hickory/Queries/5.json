@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "uni.com.bank.",
+      "Type": "SOA"
+    },
+    "ZenResponseTag": "R2"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "Zone": [
+    "foo.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "bar.foo.\tCNAME\tcom.foo.\n",
+    "com.foo.\tCNAME\tcampus.foo.\n",
+    "campus.foo.\tA\t1.1.1.1\n",
+    "foo.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "campus.foo.",
+    "Type": "A"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "A",
+        "Name": "campus.foo."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "A",
+      "Name": "campus.foo."
+    }
+  ]
+}

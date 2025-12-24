@@ -1,0 +1,35 @@
+{
+  "Zone": [
+    "net.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "net.net.\tCNAME\twww.net.\n",
+    "www.net.\tCNAME\tfnni.net.\n",
+    "fnni.net.\tA\t1.1.1.1\n",
+    "net.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "www.net.",
+    "Type": "TXT"
+  },
+  "Response": {
+    "Tag": "E2",
+    "Records": [
+      {
+        "Type": "CNAME",
+        "Name": "www.net.",
+        "Rdata": "fnni.net."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": true,
+      "Name": "fnni.net.",
+      "Type": "TXT"
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "CNAME",
+      "Name": "www.net.",
+      "Rdata": "fnni.net."
+    }
+  ]
+}

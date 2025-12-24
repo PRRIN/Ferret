@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "bar.www.",
+      "Type": "DNAME"
+    },
+    "ZenResponseTag": "E3"
+  }
+]

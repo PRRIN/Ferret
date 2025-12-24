@@ -1,0 +1,31 @@
+{
+  "Zone": [
+    "campus.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "campus.campus.\tCNAME\tuni.campus.\n",
+    "uni.campus.\tCNAME\temail.campus.\n",
+    "email.campus.\tA\t1.1.1.1\n",
+    "campus.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "campus.",
+    "Type": "SOA"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "SOA",
+        "Name": "campus."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "campus."
+    }
+  ]
+}
