@@ -1,0 +1,53 @@
+{
+  "Relevant": [
+    {
+      "RName": {
+        "Value": [
+          97
+        ]
+      },
+      "RType": 0,
+      "RData": {
+        "Value": []
+      }
+    }
+  ],
+  "Query": {
+    "QName": {
+      "Value": [
+        97,
+        0,
+        0
+      ]
+    },
+    "QType": 6
+  },
+  "Zone": {
+    "Records": [
+      {
+        "RName": {
+          "Value": [
+            97
+          ]
+        },
+        "RType": 0,
+        "RData": {
+          "Value": []
+        }
+      }
+    ]
+  },
+  "Response": {
+    "ResTag": 9,
+    "ResRecords": [],
+    "RewrittenQuery": {
+      "HasValue": false,
+      "Value": {
+        "QName": {
+          "Value": []
+        },
+        "QType": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "example.net.",
+      "Type": "TXT"
+    },
+    "ZenResponseTag": "R2"
+  }
+]

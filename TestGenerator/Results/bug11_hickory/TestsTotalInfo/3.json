@@ -1,0 +1,23 @@
+{
+  "Zone": [
+    "com.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "com.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "fnni.bank.com.",
+    "Type": "TXT"
+  },
+  "Response": {
+    "Tag": "R2",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "com."
+    }
+  ]
+}

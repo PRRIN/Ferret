@@ -1,0 +1,23 @@
+{
+  "Zone": [
+    "www.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "www.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "www.",
+    "Type": "DNAME"
+  },
+  "Response": {
+    "Tag": "E3",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "www."
+    }
+  ]
+}

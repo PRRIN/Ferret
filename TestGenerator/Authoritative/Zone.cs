@@ -225,9 +225,9 @@
             predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.SOA).Length() == 1);
 
             predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.NS).Length() == 0);
-            predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.A).Length() == 1);
+            predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.A).Length() == 0);
             predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.AAAA).Length() == 0);
-            predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.CNAME).Length() == 2);
+            predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.CNAME).Length() == 0);
             predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.DNAME).Length() == 0);
             predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.TXT).Length() == 0);
 
@@ -235,33 +235,6 @@
 
             predicates.Add(zoneDomain.GetValue().Length() == 1);
             predicates.Add(zoneDomain.GetValue().At(0).Value() == 97);
-
-            var cname_list = z.GetRecords().Where(r => r.GetRType() == RecordType.CNAME);
-            var cname0 = cname_list.At(0).Value();
-            var cname1 = cname_list.At(1).Value();
-
-            predicates.Add(cname0.GetRName().GetValue().Length() == 2);
-            predicates.Add(cname0.GetRName().GetValue().At(0).Value() == 97);
-            predicates.Add(cname0.GetRName().GetValue().At(1).Value() == 100);
-
-            predicates.Add(cname0.GetRData().GetValue().Length() == 2);
-            predicates.Add(cname0.GetRData().GetValue().At(0).Value() == 97);
-            predicates.Add(cname0.GetRData().GetValue().At(1).Value() == 101);
-
-            predicates.Add(cname1.GetRName().GetValue().Length() == 2);
-            predicates.Add(cname1.GetRName().GetValue().At(0).Value() == 97);
-            predicates.Add(cname1.GetRName().GetValue().At(1).Value() == 101);
-
-            predicates.Add(cname1.GetRData().GetValue().Length() == 2);
-            predicates.Add(cname1.GetRData().GetValue().At(0).Value() == 97);
-            predicates.Add(cname1.GetRData().GetValue().At(1).Value() == 102);
-
-            var a_list = z.GetRecords().Where(r => r.GetRType() == RecordType.A);
-            var a0 = a_list.At(0).Value();
-
-            predicates.Add(a0.GetRName().GetValue().Length() == 2);
-            predicates.Add(a0.GetRName().GetValue().At(0).Value() == 97);
-            predicates.Add(a0.GetRName().GetValue().At(1).Value() == 102);
 
             // The zone domain should be prefix to all the resource records domain name. (Condition 3; RFC1034)
             predicates.Add(Implies(
