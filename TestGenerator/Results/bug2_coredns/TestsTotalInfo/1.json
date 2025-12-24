@@ -1,0 +1,34 @@
+{
+  "Zone": [
+    "www.campus.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "bank.www.campus.\tCNAME\twww.campus.\n",
+    "www.campus.\tA\t1.1.1.1\n",
+    "www.campus.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "bank.www.campus.",
+    "Type": "TXT"
+  },
+  "Response": {
+    "Tag": "E2",
+    "Records": [
+      {
+        "Type": "CNAME",
+        "Name": "bank.www.campus.",
+        "Rdata": "www.campus."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": true,
+      "Name": "www.campus.",
+      "Type": "TXT"
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "CNAME",
+      "Name": "bank.www.campus.",
+      "Rdata": "www.campus."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "Zone": [
+    "net.fnni.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "mybankcard.net.fnni.\tCNAME\tnet.fnni.\n",
+    "net.fnni.\tA\t1.1.1.1\n",
+    "net.fnni.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "net.fnni.",
+    "Type": "SOA"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "SOA",
+        "Name": "net.fnni."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "net.fnni."
+    },
+    {
+      "Type": "A",
+      "Name": "net.fnni."
+    }
+  ]
+}

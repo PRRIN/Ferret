@@ -1,0 +1,29 @@
+{
+  "Zone": [
+    "www.campus.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "bankcard.www.campus.\tCNAME\twww.campus.\n",
+    "www.campus.\tA\t1.1.1.1\n",
+    "www.campus.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "www.campus.",
+    "Type": "TXT"
+  },
+  "Response": {
+    "Tag": "E3",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "www.campus."
+    },
+    {
+      "Type": "A",
+      "Name": "www.campus."
+    }
+  ]
+}

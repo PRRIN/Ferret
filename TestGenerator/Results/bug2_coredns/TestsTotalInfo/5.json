@@ -1,0 +1,32 @@
+{
+  "Zone": [
+    "fnni.email.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "bank.fnni.email.\tCNAME\tfnni.email.\n",
+    "fnni.email.\tA\t1.1.1.1\n",
+    "fnni.email.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "bank.fnni.email.",
+    "Type": "CNAME"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "CNAME",
+        "Name": "bank.fnni.email.",
+        "Rdata": "fnni.email."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "CNAME",
+      "Name": "bank.fnni.email.",
+      "Rdata": "fnni.email."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "bank.fnni.email.",
+      "Type": "CNAME"
+    },
+    "ZenResponseTag": "E1"
+  }
+]
