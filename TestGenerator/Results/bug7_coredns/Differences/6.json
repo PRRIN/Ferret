@@ -1,0 +1,39 @@
+[
+  {
+    "Query Name": "www.foo.",
+    "Query Type": "NS",
+    "Groups": [
+      {
+        "Server/s": "bind ",
+        "Response": [
+          "id 56415",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "www.foo. IN NS",
+          ";ANSWER",
+          "www.foo. 500 IN NS bankcard.www.foo.",
+          ";AUTHORITY",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "powerdns coredns trustdns ",
+        "Response": [
+          "id 20404",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "www.foo. IN NS",
+          ";ANSWER",
+          "www.foo. 500 IN NS bankcard.www.foo.",
+          ";AUTHORITY",
+          ";ADDITIONAL",
+          "bankcard.www.foo. 500 IN A 1.1.1.1"
+        ]
+      }
+    ]
+  }
+]

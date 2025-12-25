@@ -1,0 +1,36 @@
+{
+  "Zone": [
+    "www.foo.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "www.foo.\tNS\tbankcard.www.foo.\n",
+    "bankcard.www.foo.\tNS\tfnni.www.foo.\n",
+    "bankcard.www.foo.\tA\t1.1.1.1\n"
+  ],
+  "Query": {
+    "Name": "www.foo.",
+    "Type": "NS"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "NS",
+        "Name": "www.foo.",
+        "Rdata": "bankcard.www.foo."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "www.foo."
+    },
+    {
+      "Type": "NS",
+      "Name": "www.foo.",
+      "Rdata": "bankcard.www.foo."
+    }
+  ]
+}

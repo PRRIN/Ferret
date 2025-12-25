@@ -1,0 +1,4 @@
+mybankcard.example.			      500 IN SOA	ns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048
+mybankcard.example.			      500 IN NS		fnni.mybankcard.example.
+fnni.mybankcard.example.		      500 IN NS		email.mybankcard.example.
+fnni.mybankcard.example.		      500 IN A		1.1.1.1

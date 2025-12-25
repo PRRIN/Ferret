@@ -1,0 +1,38 @@
+[
+  {
+    "Query Name": "uni.email.net.www.",
+    "Query Type": "TXT",
+    "Groups": [
+      {
+        "Server/s": "bind powerdns coredns ",
+        "Response": [
+          "id 17812",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR",
+          ";QUESTION",
+          "uni.email.net.www. IN TXT",
+          ";ANSWER",
+          ";AUTHORITY",
+          "email.net.www. 500 IN NS example.net.www.",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "trustdns ",
+        "Response": [
+          "id 33952",
+          "opcode QUERY",
+          "rcode NXDOMAIN",
+          "flags QR AA",
+          ";QUESTION",
+          "uni.email.net.www. IN TXT",
+          ";ANSWER",
+          ";AUTHORITY",
+          "net.www. 2419200 IN SOA ns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048",
+          ";ADDITIONAL"
+        ]
+      }
+    ]
+  }
+]

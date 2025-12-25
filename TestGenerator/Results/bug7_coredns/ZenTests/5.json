@@ -1,0 +1,129 @@
+{
+  "Relevant": [
+    {
+      "RName": {
+        "Value": [
+          100,
+          97
+        ]
+      },
+      "RType": 0,
+      "RData": {
+        "Value": []
+      }
+    },
+    {
+      "RName": {
+        "Value": [
+          100,
+          97
+        ]
+      },
+      "RType": 1,
+      "RData": {
+        "Value": [
+          100,
+          97,
+          97
+        ]
+      }
+    }
+  ],
+  "Query": {
+    "QName": {
+      "Value": [
+        100,
+        97
+      ]
+    },
+    "QType": 0
+  },
+  "Zone": {
+    "Records": [
+      {
+        "RName": {
+          "Value": [
+            100,
+            97
+          ]
+        },
+        "RType": 0,
+        "RData": {
+          "Value": []
+        }
+      },
+      {
+        "RName": {
+          "Value": [
+            100,
+            97
+          ]
+        },
+        "RType": 1,
+        "RData": {
+          "Value": [
+            100,
+            97,
+            97
+          ]
+        }
+      },
+      {
+        "RName": {
+          "Value": [
+            100,
+            97,
+            97
+          ]
+        },
+        "RType": 1,
+        "RData": {
+          "Value": [
+            100,
+            97,
+            101
+          ]
+        }
+      },
+      {
+        "RName": {
+          "Value": [
+            100,
+            97,
+            97
+          ]
+        },
+        "RType": 2,
+        "RData": {
+          "Value": []
+        }
+      }
+    ]
+  },
+  "Response": {
+    "ResTag": 0,
+    "ResRecords": [
+      {
+        "RName": {
+          "Value": [
+            100,
+            97
+          ]
+        },
+        "RType": 0,
+        "RData": {
+          "Value": []
+        }
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false,
+      "Value": {
+        "QName": {
+          "Value": []
+        },
+        "QType": 0
+      }
+    }
+  }
+}

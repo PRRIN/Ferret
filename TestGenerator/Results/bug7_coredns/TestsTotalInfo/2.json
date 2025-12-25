@@ -1,0 +1,32 @@
+{
+  "Zone": [
+    "net.www.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "net.www.\tNS\temail.net.www.\n",
+    "email.net.www.\tNS\texample.net.www.\n",
+    "email.net.www.\tA\t1.1.1.1\n"
+  ],
+  "Query": {
+    "Name": "uni.email.net.www.",
+    "Type": "TXT"
+  },
+  "Response": {
+    "Tag": "R1",
+    "Records": [
+      {
+        "Type": "NS",
+        "Name": "email.net.www.",
+        "Rdata": "example.net.www."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "NS",
+      "Name": "email.net.www.",
+      "Rdata": "example.net.www."
+    }
+  ]
+}

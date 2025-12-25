@@ -25,10 +25,19 @@
 
         private static Zen<bool> RRLookupConstraints(Zen<Zone> z, Zen<Query> q, Zen<IList<ResourceRecord>> rrs)
         {
-            var soa_name = new List<byte> { 97 };
+            var soa_name = new List<byte> { 100, 97 };
             var soa_rr = new ResourceRecord { RName = new DomainName { Value = soa_name }, RType = RecordType.SOA, RData = new DomainName { Value = new List<byte>() } };
+            var ns1_name = new List<byte> { 100, 97 };
+            var ns1_data = new List<byte> { 100, 97, 97 };
+            var ns1_rr = new ResourceRecord { RName = new DomainName { Value = ns1_name }, RType = RecordType.NS, RData = new DomainName { Value = ns1_data } };
+            var ns2_name = new List<byte> { 100, 97, 97 };
+            var ns2_data = new List<byte> { 100, 97, 101 };
+            var ns2_rr = new ResourceRecord { RName = new DomainName { Value = ns2_name }, RType = RecordType.NS, RData = new DomainName { Value = ns2_data } };
 
-            var rrlist = new List<ResourceRecord> { soa_rr };
+            var aa_name = new List<byte> { 100, 97, 97 };
+            var aa_rr = new ResourceRecord { RName = new DomainName { Value = aa_name }, RType = RecordType.A, RData = new DomainName { Value = new List<byte>() } };
+
+            var rrlist = new List<ResourceRecord> { soa_rr, ns1_rr, ns2_rr, aa_rr };
             var zone = Zone.Create(rrlist);
 
             return And(

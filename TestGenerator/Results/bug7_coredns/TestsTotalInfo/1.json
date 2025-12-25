@@ -1,0 +1,30 @@
+{
+  "Zone": [
+    "fnni.bankcard.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "fnni.bankcard.\tNS\temail.fnni.bankcard.\n",
+    "email.fnni.bankcard.\tNS\twww.fnni.bankcard.\n",
+    "email.fnni.bankcard.\tA\t1.1.1.1\n"
+  ],
+  "Query": {
+    "Name": "email.foo.fnni.bankcard.",
+    "Type": "TXT"
+  },
+  "Response": {
+    "Tag": "R2",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "fnni.bankcard."
+    },
+    {
+      "Type": "NS",
+      "Name": "fnni.bankcard.",
+      "Rdata": "email.fnni.bankcard."
+    }
+  ]
+}

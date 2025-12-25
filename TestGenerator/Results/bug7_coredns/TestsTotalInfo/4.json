@@ -1,0 +1,30 @@
+{
+  "Zone": [
+    "uni.mybankcard.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "uni.mybankcard.\tNS\tbankcard.uni.mybankcard.\n",
+    "bankcard.uni.mybankcard.\tNS\tcampus.uni.mybankcard.\n",
+    "bankcard.uni.mybankcard.\tA\t1.1.1.1\n"
+  ],
+  "Query": {
+    "Name": "com.uni.mybankcard.",
+    "Type": "TXT"
+  },
+  "Response": {
+    "Tag": "R2",
+    "Records": [],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "uni.mybankcard."
+    },
+    {
+      "Type": "NS",
+      "Name": "uni.mybankcard.",
+      "Rdata": "bankcard.uni.mybankcard."
+    }
+  ]
+}

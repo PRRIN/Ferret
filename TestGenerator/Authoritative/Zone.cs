@@ -224,8 +224,8 @@
             // Zone should have exactly one SOA record. (Condition 1; RFC 1035)
             predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.SOA).Length() == 1);
 
-            predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.NS).Length() == 0);
-            predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.A).Length() == 0);
+            predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.NS).Length() == 2);
+            predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.A).Length() == 1);
             predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.AAAA).Length() == 0);
             predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.CNAME).Length() == 0);
             predicates.Add(z.GetRecords().Where(r => r.GetRType() == RecordType.DNAME).Length() == 0);
@@ -233,8 +233,40 @@
 
             var zoneDomain = z.GetRecords().Where(r => r.GetRType() == RecordType.SOA).At(0).Value().GetRName();
 
-            predicates.Add(zoneDomain.GetValue().Length() == 1);
-            predicates.Add(zoneDomain.GetValue().At(0).Value() == 97);
+            predicates.Add(zoneDomain.GetValue().Length() == 2);
+            predicates.Add(zoneDomain.GetValue().At(0).Value() == 100);
+            predicates.Add(zoneDomain.GetValue().At(1).Value() == 97);
+
+            var ns_list = z.GetRecords().Where(r => r.GetRType() == RecordType.NS);
+            var ns0 = ns_list.At(0).Value();
+            var ns1 = ns_list.At(1).Value();
+
+            predicates.Add(ns0.GetRName().GetValue().Length() == 2);
+            predicates.Add(ns0.GetRName().GetValue().At(0).Value() == 100);
+            predicates.Add(ns0.GetRName().GetValue().At(1).Value() == 97);
+
+            predicates.Add(ns0.GetRData().GetValue().Length() == 3);
+            predicates.Add(ns0.GetRData().GetValue().At(0).Value() == 100);
+            predicates.Add(ns0.GetRData().GetValue().At(1).Value() == 97);
+            predicates.Add(ns0.GetRData().GetValue().At(2).Value() == 97);
+
+            predicates.Add(ns1.GetRName().GetValue().Length() == 3);
+            predicates.Add(ns1.GetRName().GetValue().At(0).Value() == 100);
+            predicates.Add(ns1.GetRName().GetValue().At(1).Value() == 97);
+            predicates.Add(ns1.GetRName().GetValue().At(2).Value() == 97);
+
+            predicates.Add(ns1.GetRData().GetValue().Length() == 3);
+            predicates.Add(ns1.GetRData().GetValue().At(0).Value() == 100);
+            predicates.Add(ns1.GetRData().GetValue().At(1).Value() == 97);
+            predicates.Add(ns1.GetRData().GetValue().At(2).Value() == 101);
+
+            var a_list = z.GetRecords().Where(r => r.GetRType() == RecordType.A);
+            var a0 = a_list.At(0).Value();
+
+            predicates.Add(a0.GetRName().GetValue().Length() == 3);
+            predicates.Add(a0.GetRName().GetValue().At(0).Value() == 100);
+            predicates.Add(a0.GetRName().GetValue().At(1).Value() == 97);
+            predicates.Add(a0.GetRName().GetValue().At(2).Value() == 97);
 
             // The zone domain should be prefix to all the resource records domain name. (Condition 3; RFC1034)
             predicates.Add(Implies(
@@ -264,9 +296,6 @@
 
             // NS answer should not be related to a CNAME or a DNAME record. (RFC 2181)
             predicates.Add(ZoneUtils.NsDnameCname(z.GetRecords().Where(r => r.GetRType() == RecordType.NS), z.GetRecords()));
-
-            // Glue records have to exist for both in-domain and sibling domain. (In-bailiwick rule of RFC 8499)
-            predicates.Add(ZoneUtils.GlueRecords(z.GetRecords().Where(r => r.GetRType() == RecordType.NS), z.GetRecords(), zoneDomain));
 
             return predicates;
         }

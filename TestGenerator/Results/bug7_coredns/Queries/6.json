@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "www.foo.",
+      "Type": "NS"
+    },
+    "ZenResponseTag": "E1"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "fnni.mybankcard.example.",
+      "Type": "TXT"
+    },
+    "ZenResponseTag": "E4"
+  }
+]

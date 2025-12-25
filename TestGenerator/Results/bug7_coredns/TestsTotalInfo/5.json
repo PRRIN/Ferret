@@ -1,0 +1,35 @@
+{
+  "Zone": [
+    "net.bankcard.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "net.bankcard.\tNS\tfnni.net.bankcard.\n",
+    "fnni.net.bankcard.\tNS\tnet.net.bankcard.\n",
+    "fnni.net.bankcard.\tA\t1.1.1.1\n"
+  ],
+  "Query": {
+    "Name": "net.bankcard.",
+    "Type": "SOA"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "SOA",
+        "Name": "net.bankcard."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "SOA",
+      "Name": "net.bankcard."
+    },
+    {
+      "Type": "NS",
+      "Name": "net.bankcard.",
+      "Rdata": "fnni.net.bankcard."
+    }
+  ]
+}

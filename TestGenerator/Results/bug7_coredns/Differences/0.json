@@ -1,0 +1,38 @@
+[
+  {
+    "Query Name": "fnni.mybankcard.example.",
+    "Query Type": "TXT",
+    "Groups": [
+      {
+        "Server/s": "bind powerdns coredns ",
+        "Response": [
+          "id 59359",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR",
+          ";QUESTION",
+          "fnni.mybankcard.example. IN TXT",
+          ";ANSWER",
+          ";AUTHORITY",
+          "fnni.mybankcard.example. 500 IN NS email.mybankcard.example.",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "trustdns ",
+        "Response": [
+          "id 8043",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "fnni.mybankcard.example. IN TXT",
+          ";ANSWER",
+          ";AUTHORITY",
+          "mybankcard.example. 2419200 IN SOA ns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048",
+          ";ADDITIONAL"
+        ]
+      }
+    ]
+  }
+]

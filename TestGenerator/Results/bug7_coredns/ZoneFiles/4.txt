@@ -1,0 +1,4 @@
+uni.mybankcard.				      500 IN SOA	ns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048
+uni.mybankcard.				      500 IN NS		bankcard.uni.mybankcard.
+bankcard.uni.mybankcard.		      500 IN NS		campus.uni.mybankcard.
+bankcard.uni.mybankcard.		      500 IN A		1.1.1.1

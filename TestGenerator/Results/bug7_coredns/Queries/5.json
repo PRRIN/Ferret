@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "net.bankcard.",
+      "Type": "SOA"
+    },
+    "ZenResponseTag": "E1"
+  }
+]
