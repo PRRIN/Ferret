@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "*.example.",
+      "Type": "CNAME"
+    },
+    "ZenResponseTag": "E1"
+  }
+]

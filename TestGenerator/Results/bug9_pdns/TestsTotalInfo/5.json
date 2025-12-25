@@ -1,0 +1,31 @@
+{
+  "Zone": [
+    "example.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "*.example.\tCNAME\t*.example.\n",
+    "example.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "*.example.",
+    "Type": "CNAME"
+  },
+  "Response": {
+    "Tag": "E1",
+    "Records": [
+      {
+        "Type": "CNAME",
+        "Name": "*.example.",
+        "Rdata": "*.example."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": false
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "CNAME",
+      "Name": "*.example.",
+      "Rdata": "*.example."
+    }
+  ]
+}

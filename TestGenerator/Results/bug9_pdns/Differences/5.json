@@ -1,0 +1,28 @@
+[
+  {
+    "Query Name": "*.example.",
+    "Query Type": "CNAME",
+    "Groups": [
+      {
+        "Server/s": "bind powerdns coredns ",
+        "Response": [
+          "id 4827",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "*.example. IN CNAME",
+          ";ANSWER",
+          "*.example. 500 IN CNAME *.example.",
+          ";AUTHORITY",
+          "example. 500 IN NS ns1.outside.edu.",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "trustdns ",
+        "Response": "No response"
+      }
+    ]
+  }
+]

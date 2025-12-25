@@ -1,0 +1,54 @@
+[
+  {
+    "Query Name": "bar.campus.",
+    "Query Type": "SOA",
+    "Groups": [
+      {
+        "Server/s": "bind coredns ",
+        "Response": [
+          "id 43583",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "bar.campus. IN SOA",
+          ";ANSWER",
+          "bar.campus. 500 IN CNAME *.campus.",
+          "*.campus. 500 IN CNAME *.campus.",
+          ";AUTHORITY",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "powerdns ",
+        "Response": [
+          "id 22589",
+          "opcode QUERY",
+          "rcode SERVFAIL",
+          "flags QR AA",
+          ";QUESTION",
+          "bar.campus. IN SOA",
+          ";ANSWER",
+          ";AUTHORITY",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "trustdns ",
+        "Response": [
+          "id 12885",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "bar.campus. IN SOA",
+          ";ANSWER",
+          "campus. 2419200 IN SOA ns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048",
+          ";AUTHORITY",
+          "campus. 500 IN NS ns1.outside.edu.",
+          ";ADDITIONAL"
+        ]
+      }
+    ]
+  }
+]

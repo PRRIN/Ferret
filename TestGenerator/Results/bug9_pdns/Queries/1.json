@@ -1,0 +1,9 @@
+[
+  {
+    "Query": {
+      "Name": "bank.",
+      "Type": "NS"
+    },
+    "ZenResponseTag": "E3"
+  }
+]

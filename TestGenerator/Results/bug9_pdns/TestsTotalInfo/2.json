@@ -1,0 +1,33 @@
+{
+  "Zone": [
+    "bankcard.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "*.bankcard.\tCNAME\t*.bankcard.\n",
+    "bankcard.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "*.bankcard.",
+    "Type": "AAAA"
+  },
+  "Response": {
+    "Tag": "E2",
+    "Records": [
+      {
+        "Type": "CNAME",
+        "Name": "*.bankcard.",
+        "Rdata": "*.bankcard."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": true,
+      "Name": "*.bankcard.",
+      "Type": "AAAA"
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "CNAME",
+      "Name": "*.bankcard.",
+      "Rdata": "*.bankcard."
+    }
+  ]
+}

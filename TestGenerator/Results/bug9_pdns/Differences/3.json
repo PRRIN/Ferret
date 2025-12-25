@@ -1,0 +1,44 @@
+[
+  {
+    "Query Name": "foo.mybankcard.",
+    "Query Type": "CNAME",
+    "Groups": [
+      {
+        "Server/s": "bind ",
+        "Response": [
+          "id 61563",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "foo.mybankcard. IN CNAME",
+          ";ANSWER",
+          "foo.mybankcard. 500 IN CNAME *.mybankcard.",
+          ";AUTHORITY",
+          "mybankcard. 500 IN NS ns1.outside.edu.",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "powerdns coredns ",
+        "Response": [
+          "id 2102",
+          "opcode QUERY",
+          "rcode NOERROR",
+          "flags QR AA",
+          ";QUESTION",
+          "foo.mybankcard. IN CNAME",
+          ";ANSWER",
+          "foo.mybankcard. 500 IN CNAME *.mybankcard.",
+          "*.mybankcard. 500 IN CNAME *.mybankcard.",
+          ";AUTHORITY",
+          ";ADDITIONAL"
+        ]
+      },
+      {
+        "Server/s": "trustdns ",
+        "Response": "No response"
+      }
+    ]
+  }
+]

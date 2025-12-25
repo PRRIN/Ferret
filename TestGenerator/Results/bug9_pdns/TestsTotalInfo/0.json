@@ -1,0 +1,33 @@
+{
+  "Zone": [
+    "campus.\t500\tSOA\tns1.outside.edu. root.campus.edu. 3 6048 86400 2419200 6048\n",
+    "*.campus.\tCNAME\t*.campus.\n",
+    "campus.\tNS\tns1.outside.edu."
+  ],
+  "Query": {
+    "Name": "bar.campus.",
+    "Type": "SOA"
+  },
+  "Response": {
+    "Tag": "W2",
+    "Records": [
+      {
+        "Type": "CNAME",
+        "Name": "bar.campus.",
+        "Rdata": "*.campus."
+      }
+    ],
+    "RewrittenQuery": {
+      "HasValue": true,
+      "Name": "*.campus.",
+      "Type": "SOA"
+    }
+  },
+  "Relevant": [
+    {
+      "Type": "CNAME",
+      "Name": "*.campus.",
+      "Rdata": "*.campus."
+    }
+  ]
+}
